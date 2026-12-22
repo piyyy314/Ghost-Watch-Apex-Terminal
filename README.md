@@ -1,8 +1,21 @@
-# Ghost-Watch Apex Terminal
+<div align="center">
 
-A React/Vite front-end demonstration of a cybersecurity operations console. The current repository visualizes SOC, deception, telemetry, and response-workflow concepts using **synthetic demo data**. It is not a live command-and-control system, a production SOC sensor, or a verified hardware/cryptography platform.
+# ⟐ GHOST-WATCH APEX // DECEPTION LAB
 
-<badge>Simulation / UI demonstration</badge>
+**SYNTHETIC TELEMETRY · CANARY WORKFLOWS · OPERATOR UI RESEARCH**
+
+[![CI](https://github.com/piyyy314/Ghost-Watch-Apex-Terminal/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/piyyy314/Ghost-Watch-Apex-Terminal/actions/workflows/ci.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3b82f6.svg?style=for-the-badge)](LICENSE)
+[![Node.js 20 / 22](https://img.shields.io/badge/Node.js-20%20%7C%2022-339933.svg?style=for-the-badge&logo=nodedotjs)](https://nodejs.org/)
+[![React 19](https://img.shields.io/badge/React-19-61dafb.svg?style=for-the-badge&logo=react)](https://react.dev/)
+[![Vite 6](https://img.shields.io/badge/Vite-6-646cff.svg?style=for-the-badge&logo=vite)](https://vite.dev/)
+[![TypeScript 5.8](https://img.shields.io/badge/TypeScript-5.8-3178c6.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+
+*A React/Vite front-end demonstration of SOC, deception, telemetry, and response-workflow concepts using synthetic demo data.*
+
+**Simulation boundary:** not a live C2 system, production SOC sensor, hardware-attestation service, or verified cryptographic platform.
+
+</div>
 
 ## Clone the repository
 
