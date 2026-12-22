@@ -16,7 +16,7 @@
 [![Recharts](https://img.shields.io/badge/Recharts-2.15_Live_Metrics-22b5bf?style=flat-square)](https://recharts.org/)
 [![NIST SP 800-207](https://img.shields.io/badge/Zero_Trust-NIST_SP_800--207-06e1f9?style=flat-square)](https://csrc.nist.gov/publications/detail/sp/800-207/final)
 [![FIPS 203](https://img.shields.io/badge/PQC-FIPS_203_ML--KEM--768-05f3a1?style=flat-square)](https://csrc.nist.gov/pubs/fips/203/final)
-[![Live Telemetry](https://img.shields.io/badge/Live_Data-100%25_Real_Time-05f3a1?style=flat-square&logo=statuspage&logoColor=white)](#real-time-live-data-telemetry)
+[![Telemetry](https://img.shields.io/badge/Telemetry-Simulated_Demo-f59e0b?style=flat-square)](#real-time-live-data-telemetry)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 
 </div>
@@ -175,19 +175,17 @@ Traditional perimeter defense assumes an intruder can be completely locked out. 
 
 ---
 
-## Real-Time Live Data Telemetry
+## Simulated Telemetry Demonstration
 
-The platform includes a dedicated `LiveTelemetryService` streaming real-time operational data:
+The current `LiveTelemetryService` is a **front-end simulation**, not a live host-monitoring agent or hardware telemetry connector. It pre-seeds synthetic history and generates changing CPU, disk, network, temperature, and thread values with formulas and random variation. Browser heap information may influence the displayed memory estimate, but it is not a measurement of total system RAM.
 
-| Metric | Source / Engine | Real-Time Behavior |
-| ------ | --------------- | ------------------ |
-| **CPU Utilization (%)** | Frame timing & event-loop jitter | Reacts to workload, cryptographic scans, and UI rendering |
-| **CPU Core Architecture** | `navigator.hardwareConcurrency` | Accurately detects host core/thread count |
-| **Volatile RAM Enclave** | `performance.memory` heap API | Tracks memory heap footprint and PQC buffer overhead |
-| **Disk Array I/O** | `navigator.storage.estimate()` | Simulates IOPS and persistent ledger allocation |
-| **Packet Flow Latency** | High-precision `performance.now()` | Tracks ingress relay round-trip times |
+Accordingly:
+- Treat all displayed operational metrics as **simulated demo values**.
+- The `HB-9982-AX-2026` hardware anchor is a demonstration identifier, not verified device attestation.
+- LoRa/915 MHz, mesh, threat events, and hardware telemetry visualizations are not evidence of a connected radio or deployed sensor.
+- Do not use these values for incident response, compliance evidence, or operational decisions.
 
----
+A future live integration must use an authenticated telemetry agent/API, explicit source timestamps, signed device identity, freshness checks, and a clear `measured` / `simulated` / `unavailable` provenance field before any "live" claim is restored.
 
 ## Forensic PDF Audit Export
 
