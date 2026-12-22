@@ -10,6 +10,7 @@
 [![React 19](https://img.shields.io/badge/React-19-61dafb.svg?style=for-the-badge&logo=react)](https://react.dev/)
 [![Vite 6](https://img.shields.io/badge/Vite-6-646cff.svg?style=for-the-badge&logo=vite)](https://vite.dev/)
 [![TypeScript 5.8](https://img.shields.io/badge/TypeScript-5.8-3178c6.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+[![Telemetry: simulated](https://img.shields.io/badge/telemetry-simulated-lightgrey.svg?style=for-the-badge)](#simulated-telemetry-demonstration)
 
 *A React/Vite front-end demonstration of SOC, deception, telemetry, and response-workflow concepts using synthetic demo data.*
 
@@ -17,7 +18,7 @@
 
 </div>
 
-## Clone the repository
+## Contents\n\n- [Simulated telemetry demonstration](#simulated-telemetry-demonstration)\n- [Clone the repository](#clone-the-repository)\n- [Run locally](#run-locally)\n- [Explicit limitations](#explicit-limitations)\n- [Data provenance requirements](#data-provenance-requirements-for-future-live-integrations)\n- [Validation](#validation)\n- [License](#license)\n\n## Clone the repository
 
 ```bash
 git clone https://github.com/piyyy314/Ghost-Watch-Apex-Terminal.git
