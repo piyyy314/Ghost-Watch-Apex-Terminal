@@ -205,8 +205,8 @@ The **Attribution Database** generates formal cyber-forensic PDF audit documents
 
 ```bash
 # Clone the repository
-git clone https://github.com/ghost-watch/ghost-watch-apex.git
-cd ghost-watch-apex
+git clone https://github.com/piyyy314/Ghost-Watch-Apex-Terminal.git
+cd Ghost-Watch-Apex-Terminal
 
 # Install dependencies
 npm install
