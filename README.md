@@ -1,5 +1,3 @@
-<div align="center">
-
 # ⟐ GHOST-WATCH APEX // DECEPTION LAB
 
 **SYNTHETIC TELEMETRY · CANARY WORKFLOWS · OPERATOR UI RESEARCH**
@@ -16,7 +14,6 @@
 
 **Simulation boundary:** not a live C2 system, production SOC sensor, hardware-attestation service, or verified cryptographic platform.
 
-</div>
 
 ## Contents\n\n- [Simulated telemetry demonstration](#simulated-telemetry-demonstration)\n- [Clone the repository](#clone-the-repository)\n- [Run locally](#run-locally)\n- [Explicit limitations](#explicit-limitations)\n- [Data provenance requirements](#data-provenance-requirements-for-future-live-integrations)\n- [Validation](#validation)\n- [License](#license)\n\n## Clone the repository
 
